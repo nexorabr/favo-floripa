@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Favo Floripa | Cafeteria em Coqueiros, Florianópolis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Albert+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--noite:#10242e;--mar:#1c4a5e;--mel:#f2b134;--cacau:#2b1810;--creme:#fbf3e3;--azul:#1b5870;--pad:22px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}
+body{font:400 17px/1.55 'Albert Sans',sans-serif;background:var(--creme);color:var(--cacau);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Unbounded',sans-serif;font-weight:700;line-height:1.12}
+section{padding:72px var(--pad)}
+.wrap{max-width:1100px;margin:0 auto}
+.hex{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='98'%3E%3Cpath d='M28 2l26 15v30L28 62 2 47V17zM28 64v32M2 80l26-15 26 15' fill='none' stroke='%23f2b134' stroke-opacity='.13' stroke-width='2'/%3E%3C/svg%3E")}
+.dark{background-color:var(--noite);color:var(--creme)}
+.tag{font:700 12px/1 'Albert Sans';letter-spacing:.16em;text-transform:uppercase;color:var(--azul);margin-bottom:14px;display:block}
+.dark .tag{color:var(--mel)}
+.btn{display:inline-block;background:var(--mel);color:var(--cacau);font-weight:700;padding:15px 24px;border-radius:6px;text-decoration:none;border:2px solid var(--cacau);box-shadow:4px 4px 0 var(--cacau)}
+.dark .btn{border-color:var(--mel);box-shadow:4px 4px 0 #000}
+.btn.ghost{background:transparent;color:var(--creme);border-color:var(--creme);box-shadow:none}
+.nav{position:sticky;top:0;z-index:20;background:var(--noite);color:var(--creme);display:flex;justify-content:space-between;align-items:center;padding:12px var(--pad)}
+.nav b{font-family:'Unbounded';font-size:15px;color:var(--mel)}
+.nav a{color:var(--creme);font-weight:700;font-size:14px;text-decoration:none;border:1.5px solid var(--mel);padding:8px 14px;border-radius:6px}
+/* topo */
+.topo{padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{aspect-ratio:5/4;overflow:hidden}
+.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:40px var(--pad) 56px}
+.topo h1{font-size:clamp(30px,8.6vw,64px);margin-bottom:18px}
+.topo h1 em{font-style:normal;color:var(--mel)}
+.topo p{font-size:18px;max-width:34em;margin-bottom:28px;opacity:.92}
+.topo .bt{display:flex;flex-wrap:wrap;gap:14px}
+.faixa{background:var(--mel);color:var(--cacau);padding:26px var(--pad);text-align:center;font-family:'Unbounded';font-weight:700;font-size:clamp(16px,4.6vw,24px)}
+.faixa span{display:block;font:500 14px 'Albert Sans';margin-top:6px}
+/* vitrine */
+.vt h2,.gal h2,.dep h2,.pd h2,.du h2,.hr h2{font-size:clamp(26px,7vw,44px);margin-bottom:12px}
+.vt .sub{max-width:32em;margin-bottom:34px}
+.grid{display:grid;gap:34px;grid-template-columns:minmax(0,1fr)}
+.card{background:#fff;border:2px solid var(--cacau);border-radius:10px;overflow:hidden;box-shadow:7px 7px 0 var(--mel)}
+.card .pic{aspect-ratio:4/5;overflow:hidden}
+.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding:22px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{margin-bottom:18px}
+/* casa */
+.casa{padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.casa .im{aspect-ratio:4/5;overflow:hidden}.casa .im img{width:100%;height:100%;object-fit:cover}
+.casa .tx{padding:56px var(--pad)}
+.casa h2{font-size:clamp(26px,7vw,42px);margin-bottom:16px}
+.casa p{margin-bottom:14px}
+.frase{padding:80px var(--pad);background:var(--azul);color:var(--creme);text-align:center}
+.frase p{font:700 clamp(24px,6.6vw,44px)/1.25 'Unbounded';max-width:20em;margin:0 auto}
+/* galeria */
+.gal .g{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.gal figure{border-radius:10px;overflow:hidden;border:2px solid var(--cacau)}
+.gal figure.a{aspect-ratio:4/5}.gal figure.b{aspect-ratio:1/1}.gal figure.c{aspect-ratio:4/3}
+.gal img{width:100%;height:100%;object-fit:cover}
+/* depoimentos */
+.dep .q{display:grid;gap:20px;grid-template-columns:minmax(0,1fr)}
+.dep blockquote{border:1.5px solid var(--mel);border-radius:10px;padding:24px}
+.dep cite{display:block;margin-top:14px;font-style:normal;font-weight:700;color:var(--mel);font-size:15px}
+/* pedido */
+.pd form{background:#fff;border:2px solid var(--cacau);border-radius:10px;padding:26px;box-shadow:7px 7px 0 var(--mel);max-width:640px}
+.pd fieldset{border:0;padding:0;display:grid;gap:10px;margin-bottom:20px}
+.pd legend{font:700 18px 'Unbounded';margin-bottom:12px}
+.pd fieldset label{display:flex;gap:12px;align-items:center;padding:13px 14px;border:1.5px solid #cdb99b;border-radius:8px;cursor:pointer}
+.pd label:has(input[type=checkbox]:checked){background:var(--noite);color:var(--creme);border-color:var(--noite)}
+.pd label:has(:focus-visible){outline:3px solid var(--mel);outline-offset:2px}
+.pd input[type=checkbox]{width:20px;height:20px;accent-color:var(--mel)}
+.pd input[type=text]{width:100%;padding:13px;border:1.5px solid #cdb99b;border-radius:8px;font:inherit;margin:8px 0 18px}
+.pd [data-msg]{background:var(--creme);padding:14px;border-radius:8px;margin-bottom:20px;font-size:15px}
+.pd .btn{display:block;text-align:center}
+/* dúvidas */
+.du details{border-bottom:1.5px solid rgba(251,243,227,.3);padding:20px 0}
+.du summary{font:700 17px 'Albert Sans';cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.du summary::after{content:'+';color:var(--mel);font-size:24px;line-height:1}
+.du details[open] summary::after{content:'−'}
+.du p{margin-top:12px;opacity:.9}
+/* horário */
+.hr .cols{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+.hr ul{list-style:none;padding:0}
+.hr li{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1.5px solid #d9c7a8}
+.hr .end{font-size:19px;margin-bottom:22px}
+footer{background:var(--noite);color:var(--creme);padding:44px var(--pad) 120px;text-align:center;font-size:14px}
+footer b{font-family:'Unbounded';color:var(--mel);display:block;font-size:20px;margin-bottom:8px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;text-align:center;transform:translateY(170%);transition:transform .3s}
+.fixo.on{transform:none}
+@media(min-width:820px){
+ section{padding:110px 40px}
+ .topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px;align-items:stretch}
+ .topo .foto{order:2;aspect-ratio:auto;height:100%}
+ .topo .tx{padding:90px 60px;align-self:center}
+ .grid{grid-template-columns:repeat(6,minmax(0,1fr))}.card{grid-column:span 2}.card:nth-child(n+4){grid-column:span 3}
+ .casa{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.casa .im{aspect-ratio:auto;min-height:560px}.casa .tx{align-self:center;padding:80px 60px}
+ .gal .g{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .dep .q,.hr .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .fixo{display:none}
+}
+@media(prefers-reduced-motion:reduce){.fixo{transition:none}}
+</style></head><body>
+<header class="nav"><b>Favo</b><a data-btn data-botao-topo href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir</a></header>
+
+<section class="topo dark hex" style="padding:0">
+ <div class="foto"><img src="img/hero.jpg" alt="Suco de laranja e torrada com presunto e flores na mesa do Favo" width="1050" height="835"></div>
+ <div class="tx">
+  <span class="tag" data-abre="0">Cafeteria em Coqueiros, Florianópolis</span>
+  <h1 data-abre="1">Café, doce e <em>mesa de frente</em> pro mar.</h1>
+  <p data-abre="2">O Favo é o lugar de tortas, doces de chocolate, café da manhã na bandeja e brunch com vista para a praia.</p>
+  <div class="bt" data-cta-topo data-abre="3"><a data-btn class="btn" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Fazer um pedido</a><a data-btn class="btn ghost" href="#vitrine">Ver o que tem</a></div>
+ </div>
+</section>
+<div class="faixa">Nota 4,6 no Google<span>1.284 avaliações de quem já passou por lá</span></div>
+
+<section class="vt" id="vitrine"><div class="wrap">
+ <span class="tag">A vitrine</span><h2>O que sai do Favo</h2>
+ <p class="sub">Escolha o que deu vontade e chame no WhatsApp. Os valores a gente passa na conversa.</p>
+ <div class="grid"><article class="card" data-entra="sobe"><div class="pic"><img src="img/torta.jpg" alt="Torta de chocolate com uvas" loading="lazy"></div><div class="ct"><h3>Torta de chocolate com uvas</h3><p>Fatia generosa com uvas e fios de chocolate, servida com café coado.</p><a data-btn class="btn" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20a%20torta%20de%20chocolate%20com%20uvas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/favo.jpg" alt="Doce de chocolate com favo" loading="lazy"></div><div class="ct"><h3>Doce de chocolate com favo</h3><p>Camadas de chocolate com a cobertura em favo de mel, a cara da casa.</p><a data-btn class="btn" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20o%20doce%20de%20chocolate%20com%20favo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/bandeja.jpg" alt="Café da manhã na bandeja" loading="lazy"></div><div class="ct"><h3>Café da manhã na bandeja</h3><p>Ovos mexidos, torradas, frutas, bolo, suco e café, tudo numa bandeja só.</p><a data-btn class="btn" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20o%20caf%C3%A9%20da%20manh%C3%A3%20na%20bandeja.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/vitrine.jpg" alt="Vitrine de doces e tortas" loading="lazy"></div><div class="ct"><h3>Vitrine de doces e tortas</h3><p>Bolos, tortas e docinhos à mostra no balcão. É só escolher o seu.</p><a data-btn class="btn" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20saber%20o%20que%20tem%20na%20vitrine%20hoje.%20Pode%20me%20passar%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/g-tomate.jpg" alt="Torrada com tomate e folhas" loading="lazy"></div><div class="ct"><h3>Torrada com tomate e folhas</h3><p>Pão torrado com tomate, folhas e um toque de pesto no prato.</p><a data-btn class="btn" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20a%20torrada%20com%20tomate%20e%20folhas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div>
+</div></section>
+
+<section class="casa dark hex" style="padding:0">
+ <div class="im" data-entra="foto"><div class="pic" style="height:100%"><img src="img/deck.jpg" alt="Deck de madeira com mesas e guarda-sóis de frente para a praia" loading="lazy"></div></div>
+ <div class="tx"><span class="tag">A casa</span><h2>Deck de madeira, guarda-sol e o mar ali na frente.</h2>
+ <p>Tem área interna e área externa com vista para a praia, em Coqueiros.</p><p>R. Des. Pedro Silva, 3078, Coqueiros, Florianópolis.</p></div>
+</section>
+
+<section class="frase"><p data-palavras>Torta na mesa, café quente e a praia no fundo.</p></section>
+
+<section class="gal"><div class="wrap">
+ <span class="tag">Detalhes</span><h2>De pertinho</h2>
+ <div class="g">
+  <figure class="b"><img src="img/g-uva.jpg" alt="Uvas e chocolate sobre a torta" loading="lazy"></figure>
+  <figure class="a"><img src="img/g-castanha.jpg" alt="Fatia de bolo de chocolate com cobertura crocante" loading="lazy"></figure>
+  <figure class="a"><img src="img/g-copos.jpg" alt="Café com leite e suco de laranja em copos de vidro" loading="lazy"></figure>
+  <figure class="c"><img src="img/g-mar.jpg" alt="Guarda-sol e céu na área externa" loading="lazy"></figure>
+ </div>
+</div></section>
+
+<section class="dep dark hex"><div class="wrap">
+ <span class="tag">Dito no Google</span><h2>Quem deu 5 estrelas</h2>
+ <div class="q">
+  <blockquote>Ambiente super gostoso, com área interna (quentinha e cozy) e externa com vista para praia.<br>Sensacional tudo que já comi de lá.<br>E, uma das melhores coisas: atendimento maravilhoso, super cuidadoso 🥹❤️<cite>Maysa C., no Google</cite></blockquote>
+  <blockquote>Recomendo demais!!!<br><br>Viemos em casal, vista linda, os sanduíches são obrigatórios - o pão natural é absurdo!<br><br>Para quem gosta do café gelado: Iced de Caramelo e Cappuccino Cremoso… sem palavras!!!<br><br>Valeu Renan pelo atendimento especial, os caras servem bem! Nota 10<cite>Mateus A., no Google</cite></blockquote>
+ </div>
+</div></section>
+
+<section class="pd" id="pedido"><div class="wrap">
+ <span class="tag">Monte o pedido</span><h2>O que vai hoje?</h2><p style="margin-bottom:28px;max-width:30em">Marque o que quer e a mensagem sai pronta no WhatsApp.</p>
+ <form data-pedido="5548991070427" data-oi="Oi, Favo! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="Pode me passar os valores?">
+  <fieldset><legend>Escolha</legend>
+   <label><input type="checkbox" value="a torta de chocolate com uvas">Torta de chocolate com uvas</label>
+   <label><input type="checkbox" value="o doce de chocolate com favo">Doce de chocolate com favo</label>
+   <label><input type="checkbox" value="o café da manhã na bandeja" checked>Café da manhã na bandeja</label>
+   <label><input type="checkbox" value="a torrada com tomate e folhas">Torrada com tomate e folhas</label>
+   <label><input type="checkbox" value="um doce da vitrine">Um doce da vitrine</label>
+  </fieldset>
+  <label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+  <p data-msg aria-live="polite">Oi, Favo! Vim pelo site e quero fazer um pedido.</p>
+  <a data-btn data-envia class="btn" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Enviar no WhatsApp</a>
+ </form>
+</div></section>
+
+<section class="du dark hex"><div class="wrap" style="max-width:760px">
+ <span class="tag">Dúvidas</span><h2>Antes de pedir</h2>
+ <details><summary>Como faço o pedido?</summary><p>Marque os itens no "monte o pedido" ou toque em Pedir no item. A conversa abre no WhatsApp da casa, com a mensagem pronta.</p></details>
+ <details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa. Pergunte no WhatsApp.</p></details>
+ <details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+ <details><summary>Qual o horário?</summary><p>Segunda a sexta, das 9h às 20h. Sábado e domingo, das 8h às 20h.</p></details>
+ <details><summary>Tem mesa com vista?</summary><p>Tem área interna e área externa com vista para a praia, em Coqueiros.</p></details>
+ <details><summary>Onde fica?</summary><p>R. Des. Pedro Silva, 3078, Coqueiros, Florianópolis, SC. Instagram: @favofloripa.</p></details>
+</div></section>
+
+<section class="hr"><div class="wrap">
+ <span class="tag">Horário e endereço</span><h2>Venha tomar um café</h2>
+ <div class="cols"><div><p class="end">R. Des. Pedro Silva, 3078<br>Coqueiros, Florianópolis, SC<br>88080-700</p><a data-btn class="btn" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+ <ul><li><span>Segunda a sexta</span><b>09:00 – 20:00</b></li><li><span>Sábado</span><b>08:00 – 20:00</b></li><li><span>Domingo</span><b>08:00 – 20:00</b></li></ul></div>
+</div></section>
+<footer><b>Favo</b>Cafeteria em Coqueiros, Florianópolis · @favofloripa</footer>
+<a data-btn class="btn fixo" id="fx" href="https://wa.me/5548991070427?text=Oi%2C%20Favo%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script>
+<!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
